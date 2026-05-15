@@ -1,0 +1,6 @@
+fileignoreconfig:
+- filename: creditcard.csv
+  checksum: c58603e17c9219fdef1cb82412cb079557778a9389d80e8a5f1bc827aad81a56
+- filename: project_eda.ipynb
+  checksum: f401c360ceae5dc131c8514c70df733444ef4b78b2fc4fd7b8009ad196c47a76
+version: "1.0"
